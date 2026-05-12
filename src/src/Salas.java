@@ -1,7 +1,7 @@
 package src;
 
 public class Salas {
-	
+	// ATRIBUTOS
 	int numero;
 	int capacidade;
 	String recursos;

@@ -3,24 +3,32 @@ package src;
 import java.time.LocalDate;
 
 public class Cliente {
+	// ATRIBUTOS
 	private int codigo;
 	private String nome;
 	private String CPF;
 	private LocalDate dtNascimento;
+	private Fidelidade fidelidade;
+	
+	
+	
 	
 	//1º MÁXIMA DO 0.0 = ENCAPSULAMENTO
 	public Cliente(){
 		setCodigo(0);
+		setCPF("");
 		setNome("");
-		setdtNascimento(LocalDate.now());
+		setDtNascimento(LocalDate.now());
+		setFidelidade(null);
 	}
 	
 	//2º MÁXIMA DO 0.0 = SOBRECARGA
-	public Cliente(int codigo, String nome, String CPF, LocalDate dtNascimento) {
+	public Cliente(int codigo, String nome, String CPF, LocalDate dtNascimento, Fidelidade fidelidade) {
 		setCodigo(codigo);
 		setNome(nome);
 		setCPF(CPF);
-		setdtNascimento(dtNascimento);
+		setDtNascimento(dtNascimento);
+		setFidelidade(fidelidade);
 	}
 	
 	//METODOS MODIFICADORES
@@ -48,17 +56,28 @@ public class Cliente {
 	}//fim do get CPF
 	
 	
-	public void setdtNascimento(LocalDate dtNascimento) {
+	public void setDtNascimento(LocalDate dtNascimento) {
 		this.dtNascimento = dtNascimento;
 	}// fim do set nascimento
-	public LocalDate getdtNascimento() {
+	public LocalDate getDtNascimento() {
 		return this.dtNascimento;
-	}
+	}//fim do get nascimento
+	
+	public void setFidelidade(Fidelidade fidelidade) {
+		this.fidelidade = fidelidade;
+	}//fim do set Fidelidade
+	public Fidelidade getFidelidade() {
+		return this.fidelidade;
+	}//fim do get fidelidade
+	
+	
 	
 	
 	public String imprimir() {
-		return "Nome" 		+ 	getNome() +
-				"CPF"		+	getCPF();
+		return  "\nCodigo: "		+	getCodigo()		+
+				"\nNome: " 			+ 	getNome()		+
+				"\nCPF: "		 	+	getCPF()		+
+				"\nNascimento: "	+	getDtNascimento();
 	}// FIM DO IMPRIMIR 
 			
 } // Fim da classe

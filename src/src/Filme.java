@@ -1,11 +1,12 @@
 package src;
 
 public class Filme {
+	// ATRIBUTOS
+	private String titulo;
+	private String genero;
+	private Float duracao; 
+	private int classificacaoIndicativa;
 	
-	String titulo;
-	String genero;
-	Float duracao; 
-	int classificacaoIndicativa;
 	
 	//1° MÁXIMA DO 0.0 = ENCAPSULAMENTO
 	public Filme() {
@@ -54,9 +55,10 @@ public class Filme {
 	} // Fim do getClassificacaoIndicativa
 	
 	public String imprimir() {
-		return "Titulo: " + getTitulo() +
-			   "\nGenero: " + getGenero() +
-			   "\nDuracao: " + getDuracao();
+		return "Titulo: " 			+ getTitulo() 		+
+			   "\nGenero: " 		+ getGenero() 		+
+			   "\nDuracao: " 		+ getDuracao()		+
+			   "\nClassificação: "	+ getClassificacaoIndicativa();
 	} // Fim do imprimir
 
 } // Fim da classe

@@ -1,7 +1,7 @@
 package src;
 
 public class Fidelidade {
-	
+	// ATRIBUTOS
 	String numero;
 	int pontos;
 	String nivel;
