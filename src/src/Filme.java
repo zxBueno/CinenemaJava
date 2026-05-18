@@ -2,6 +2,7 @@ package src;
 
 public class Filme {
 	// ATRIBUTOS
+	private int codigo;
 	private String titulo;
 	private String genero;
 	private Float duracao; 
@@ -10,6 +11,7 @@ public class Filme {
 	
 	//1° MÁXIMA DO 0.0 = ENCAPSULAMENTO
 	public Filme() {
+	setCodigo(0);	
 	setTitulo("");
 	setGenero("");
 	setDuracao(0f);
@@ -17,7 +19,8 @@ public class Filme {
 	}
 	
 	//2º MÁXIMA DO 0.0 = SOBRECARGA
-	public Filme(String titulo, String genero, Float duracao, int classificacaoindicativa) {
+	public Filme(int codigo, String titulo, String genero, Float duracao, int classificacaoindicativa) {
+		setCodigo(codigo);
 		setTitulo(titulo);
 		setGenero(genero);
 		setDuracao(duracao);
@@ -25,6 +28,14 @@ public class Filme {
 		}
 	
 	// Métodos modificadores
+	
+	public void setCodigo(int codigo) {
+		this.codigo = codigo;
+	}//FIM DO SET CODIGO
+	public int getCodigo() {
+		return this.codigo;
+	}//FIM DO GET CODIGO
+	
 	
 	public void setTitulo(String titulo) {
 		this.titulo = titulo;

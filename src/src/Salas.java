@@ -39,8 +39,18 @@ public class Salas {
 	public void setRecursos(String recursos) {
 		this.recursos = recursos;
 	} // Fim do setRecursos
-	public String recursos() {
+	public String getRecursos() {
 		return this.recursos;
 	} // Fim do getRecursos
+	
+	// Método imprimir
+	public String imprimir() {
+
+		return "Numero da Sala: " + getNumero() +
+			   "\nCapacidade: " + getCapacidade() +
+			   "\nRecursos: " + getRecursos();
+
+	} // Fim do imprimir
 
 }
+

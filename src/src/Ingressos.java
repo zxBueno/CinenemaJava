@@ -4,6 +4,7 @@ import java.util.*;
 
 public class Ingressos {
 	// ATRIBUTOS
+	private int codigo;
 	private Cliente cliente;
 	private Sessao sessao;
 	private Promocoes promocao;
@@ -15,7 +16,7 @@ public class Ingressos {
 	
 	// 1° MÁXIMA DO 0.0 = ENCAPSULAMENTO
 		public Ingressos() {
-
+			setCodigo(0);
 			setCliente(null);
 			setSessao(null);
 			setPromocao(null);
@@ -28,6 +29,7 @@ public class Ingressos {
 
 		// 2° MÁXIMA DO 0.0 = SOBRECARGA
 		public Ingressos(
+				int codigo,
 				Cliente cliente,
 				Sessao sessao,
 				Promocoes promocao,
@@ -36,7 +38,7 @@ public class Ingressos {
 				Date dataCompra,
 				String status
 		) {
-
+			setCodigo(codigo);
 			setCliente(cliente);
 			setSessao(sessao);
 			setPromocao(promocao);
@@ -48,6 +50,13 @@ public class Ingressos {
 		}
 
 		// Métodos modificadores
+		public void setCodigo(int codigo) {
+			this.codigo = codigo;
+		}//FIM DO SET CODIGO
+		public int getCodigo() {
+			return this.codigo;
+		}//FIM DO GET CODIGO
+		
 		public void setCliente(Cliente cliente) {
 			this.cliente = cliente;
 		}//fim do set cliente

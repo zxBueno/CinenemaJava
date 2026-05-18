@@ -2,25 +2,35 @@ package src;
 
 public class Sessao {
 	// ATRIBUTOS
+	private int codigo;
 	private Filme  filme;
 	private Salas  sala;
 	private String horario;
 	
 	//1º MAXIMA DO 0.0 = ENCAPSULAMENTO
 	public Sessao() {
+		setCodigo(0);
 		setFilme(null);
 		setSala(null);
 		setHorario("");
 	}//fim dp encapsulamento
 	
 	//2º MAXIMA DO 0.0 = SOBRECARGA
-	public Sessao(Filme filme, Salas sala, String horario ) {
+	public Sessao(int codigo, Filme filme, Salas sala, String horario ) {
+		setCodigo(codigo);
 		setFilme(filme);
 		setSala(sala);
 		setHorario(horario);
 	}//fim do sobrecarga
 	
 	//METODOS MODIFICADORES
+	public void setCodigo(int codigo) {
+		this.codigo = codigo;
+	}//FIM DO SET CODIGO
+	public int getCodigo() {
+		return this.codigo;
+	}//FIM DO GET CODIGO
+	
 	public Filme getFilme() {
 		return this.filme;
 	}//fim do get filme

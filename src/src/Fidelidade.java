@@ -2,9 +2,10 @@ package src;
 
 public class Fidelidade {
 	// ATRIBUTOS
-	String numero;
-	int pontos;
-	String nivel;
+	private Cliente cliente;
+	private String numero;
+	private int pontos;
+	private String nivel;
 	
 	// 1° MÁXIMA DO 0.0 = ENCAPSULAMENTO
 	public Fidelidade() {
@@ -20,9 +21,16 @@ public class Fidelidade {
 	}
 	
 	// Métodos modificadores
+	
 	public void setNumero(String numero) {
 		this.numero = numero;
 	} // Fim do setNumero
+	public Cliente getCliente() {
+		return cliente;
+	}
+	public void setCliente(Cliente cliente) {
+		this.cliente = cliente;
+	}
 	public String getNumero() {
 		return this.numero;
 	} // Fim do getNumero
@@ -37,8 +45,16 @@ public class Fidelidade {
 	public void setNivel(String nivel) {
 		this.nivel = nivel;
 	} // Fim do setNivel
-	public String nivel() {
+	public String getNivel() {
 		return this.nivel;
 	} // Fim do getNivel
 
+	public String imprimir() {
+
+		return "Numero: " + getNumero() +
+			   "\nPontos: " + getPontos() +
+			   "\nNivel: " + getNivel();
+
+	} // Fim do imprimir
+	
 } // Fim da classe

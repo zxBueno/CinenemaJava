@@ -3,6 +3,7 @@ import java.util.*;
 
 public class Promocoes {
 	// ATRIBUTOS
+	private int codigo;
 	private String descricao;
 	private Float percentualDesconto;
 	private Date dataInicio;
@@ -28,6 +29,13 @@ public class Promocoes {
 	}
 
 	//METODOS MODIFICADORES
+	public void setCodigo(int codigo) {
+		this.codigo = codigo;
+	}//FIM DO SET CODIGO
+	public int getCodigo() {
+		return this.codigo;
+	}//FIM DO GET CODIGO
+	
 	public String getDescricao() {
 		return descricao;
 	}//Fim do get Descricao
