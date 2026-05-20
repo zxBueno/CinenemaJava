@@ -21,7 +21,7 @@ public class Conexao {
 			String usuario = "root";
 
 			// Senha do MySQL
-			String senha = "110426";
+			String senha = "aluno";
 
 			// Realiza conexão
 			conn =
